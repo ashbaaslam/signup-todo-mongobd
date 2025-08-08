@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+
+.todo-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 2rem;
+  background: #1e1e1e;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ffc840;
+  animation: fadeIn 0.7s ease;
+}
+ h2{
+  text-align: center;
+  color: #ffffff;
+  margin-bottom:1.5rem ;
+  font-size: 30px;
+ }
+
+.input-group {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: #2b2b2b;
+  border: 2px solid transparent;
+  border-radius: 10px 0 0 10px;
+  color: #fff;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #00ffc8;
+  box-shadow: 0 0 10px #00ffc8;
+}
+
+.input-group button {
+  padding: 0.75rem 1.5rem;
+  background-color: #00ffc8;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.input-group button:hover {
+  background-color: #00bfa6;
+  transform: scale(1.05);
+}
+
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1.2rem;
+}
+
+.filter-buttons button {
+  padding: 0.6rem 1.2rem;
+  background: #2a2a2a;
+  color: #00ffc8;
+  border: 2px solid #00ffc8;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.2s;
+}
+
+.filter-buttons button:hover {
+  background: #00ffc8;
+  color: #000;
+  transform: scale(1.05);
+}
+
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  background: #2b2b2b;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.7rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+  box-shadow: 0 0 0 transparent;
+  animation: fadeInUp 0.4s ease;
+}
+
+.todo-item:hover {
+  background: #3a3a3a;
+  box-shadow: 0 0 12px #00ffc870;
+}
+
+.todo-item span {
+  flex: 1;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ff4d4d;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.3s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.3);
+  color: #ff0000;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(15px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
